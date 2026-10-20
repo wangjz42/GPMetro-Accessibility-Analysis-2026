@@ -1,0 +1,17 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+rjavaenv/
+
+# r5r and analysis caches (large, can be rebuilt)
+r5r_network/
+acc_cache_blocks/
+*.rds
+
+# Raw inputs (large; note where to download them in a README instead)
+*.osm.pbf
+
+# Node
+web/node_modules/
+web/dist/
